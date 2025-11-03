@@ -76,4 +76,5 @@ P4-Implementation-of-Chatbot-using-NLP/
 
 ## **Contributors**
 
-- [Mehul Mangal](https://github.com/Mehulmm)  
+- [Jitesh Goswami](https://github.com/Jiteshadf)
+
